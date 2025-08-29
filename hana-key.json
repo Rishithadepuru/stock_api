@@ -1,0 +1,7 @@
+{
+  "host": "e5fc9e20-1349-4500-9b42-772b2207f3b5.hana.trial-us10.hanacloud.ondemand.com",
+  "port": "443",
+  "user":"DBADMIN",
+  "password":"Admin123",
+  "schema": "INVTRISK"
+}
